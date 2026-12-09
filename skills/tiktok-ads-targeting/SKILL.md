@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-targeting
-description: TikTok Ads targeting with PaidSync: locations, age, gender, interests and audiences for TikTok ad groups, broad versus narrow targeting and location search. Use for TikTok targeting, TikTok audiences or TikTok ad group settings.
+description: "TikTok Ads targeting with PaidSync: locations, age, gender, interests and audiences for TikTok ad groups, broad versus narrow targeting and location search. Use for TikTok targeting, TikTok audiences or TikTok ad group settings."
 compatibility: Needs the PaidSync TikTok Ads MCP server at https://mcp.paidsync.ai/mcp/tiktok-ads with a TikTok Ads account connected.
 metadata:
   publisher: PaidSync

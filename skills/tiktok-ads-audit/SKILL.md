@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-audit
-description: TikTok Ads audit with PaidSync: campaign structure, ad group targeting, video creative performance and fatigue, budgets, bidding and conversion results, ranked by money at stake. Use for a TikTok Ads audit, TikTok account review or health check.
+description: "TikTok Ads audit with PaidSync: campaign structure, ad group targeting, video creative performance and fatigue, budgets, bidding and conversion results, ranked by money at stake. Use for a TikTok Ads audit, TikTok account review or health check."
 compatibility: Needs the PaidSync TikTok Ads MCP server at https://mcp.paidsync.ai/mcp/tiktok-ads with a TikTok Ads account connected.
 metadata:
   publisher: PaidSync

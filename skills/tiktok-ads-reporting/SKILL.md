@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-reporting
-description: TikTok Ads reporting with PaidSync: performance by campaign, ad group and ad, video metrics, spend, conversions, CPA and ROAS over any date range, including large async reports. Use for a TikTok Ads report or weekly TikTok performance report.
+description: "TikTok Ads reporting with PaidSync: performance by campaign, ad group and ad, video metrics, spend, conversions, CPA and ROAS over any date range, including large async reports. Use for a TikTok Ads report or weekly TikTok performance report."
 compatibility: Needs the PaidSync TikTok Ads MCP server at https://mcp.paidsync.ai/mcp/tiktok-ads with a TikTok Ads account connected.
 metadata:
   publisher: PaidSync

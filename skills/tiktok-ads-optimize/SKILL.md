@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-optimize
-description: Optimize TikTok Ads with PaidSync: move budget to ad groups that convert, adjust bids and budgets, pause losing ads and ad groups and scale winners, each change with before and after values. Use to optimize TikTok Ads ROAS, CPA or budgets.
+description: "Optimize TikTok Ads with PaidSync: move budget to ad groups that convert, adjust bids and budgets, pause losing ads and ad groups and scale winners, each change with before and after values. Use to optimize TikTok Ads ROAS, CPA or budgets."
 compatibility: Needs the PaidSync TikTok Ads MCP server at https://mcp.paidsync.ai/mcp/tiktok-ads with a TikTok Ads account connected.
 metadata:
   publisher: PaidSync

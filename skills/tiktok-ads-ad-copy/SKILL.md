@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-ad-copy
-description: Write TikTok Ads ad copy with PaidSync: ad text, hooks and calls to action for TikTok video ads in a native TikTok tone, based on the ads that already perform. Use for TikTok ad copy, TikTok ad text or video hooks.
+description: "Write TikTok Ads ad copy with PaidSync: ad text, hooks and calls to action for TikTok video ads in a native TikTok tone, based on the ads that already perform. Use for TikTok ad copy, TikTok ad text or video hooks."
 compatibility: Needs the PaidSync TikTok Ads MCP server at https://mcp.paidsync.ai/mcp/tiktok-ads with a TikTok Ads account connected.
 metadata:
   publisher: PaidSync

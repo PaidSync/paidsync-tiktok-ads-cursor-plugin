@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-launch-campaign
-description: Launch a TikTok Ads campaign with PaidSync: objective, budget, ad group targeting, placements, bidding, video ads and identity, built paused as a draft the user approves. Use to create, set up or launch a TikTok Ads campaign.
+description: "Launch a TikTok Ads campaign with PaidSync: objective, budget, ad group targeting, placements, bidding, video ads and identity, built paused as a draft the user approves. Use to create, set up or launch a TikTok Ads campaign."
 compatibility: Needs the PaidSync TikTok Ads MCP server at https://mcp.paidsync.ai/mcp/tiktok-ads with a TikTok Ads account connected.
 metadata:
   publisher: PaidSync

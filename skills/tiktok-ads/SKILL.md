@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads
-description: TikTok Ads campaign management with PaidSync: campaigns, ad groups, ads, video creative, targeting and budgets in TikTok Ads Manager, with advertiser switching for agencies. Use for anything on TikTok Ads, TikTok Ads Manager or TikTok for Business.
+description: "TikTok Ads campaign management with PaidSync: campaigns, ad groups, ads, video creative, targeting and budgets in TikTok Ads Manager, with advertiser switching for agencies. Use for anything on TikTok Ads, TikTok Ads Manager or TikTok for Business."
 compatibility: Needs the PaidSync TikTok Ads MCP server at https://mcp.paidsync.ai/mcp/tiktok-ads with a TikTok Ads account connected.
 metadata:
   publisher: PaidSync

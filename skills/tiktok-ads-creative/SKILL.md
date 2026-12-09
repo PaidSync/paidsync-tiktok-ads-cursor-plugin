@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-creative
-description: TikTok video creative with PaidSync: video ad performance, creative fatigue across two windows, video and image uploads, Smart Creative (ACO) ads and refreshing tired TikTok video ads. Use for TikTok creative, TikTok video ads, creative fatigue or uploading TikTok videos.
+description: "TikTok video creative with PaidSync: video ad performance, creative fatigue across two windows, video and image uploads, Smart Creative (ACO) ads and refreshing tired TikTok video ads. Use for TikTok creative, TikTok video ads, creative fatigue or uploading TikTok videos."
 compatibility: Needs the PaidSync TikTok Ads MCP server at https://mcp.paidsync.ai/mcp/tiktok-ads with a TikTok Ads account connected.
 metadata:
   publisher: PaidSync

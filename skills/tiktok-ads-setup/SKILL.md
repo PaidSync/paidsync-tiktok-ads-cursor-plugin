@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-setup
-description: Connect TikTok Ads to Cursor with PaidSync: sign in to the PaidSync TikTok Ads MCP server, link TikTok Ads Manager advertisers through TikTok's OAuth, pick the advertiser and answer PaidSync plan and support questions. Use for TikTok Ads setup or when no advertiser is connected.
+description: "Connect TikTok Ads to Cursor with PaidSync: sign in to the PaidSync TikTok Ads MCP server, link TikTok Ads Manager advertisers through TikTok's OAuth, pick the advertiser and answer PaidSync plan and support questions. Use for TikTok Ads setup or when no advertiser is connected."
 compatibility: Needs the PaidSync TikTok Ads MCP server at https://mcp.paidsync.ai/mcp/tiktok-ads with a TikTok Ads account connected.
 metadata:
   publisher: PaidSync
