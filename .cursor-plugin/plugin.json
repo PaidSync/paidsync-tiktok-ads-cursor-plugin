@@ -1,0 +1,53 @@
+{
+  "name": "paidsync-tiktok-ads",
+  "displayName": "TikTok Ads by PaidSync.ai",
+  "version": "1.0.0",
+  "description": "Campaign management, ad groups, video creative, targeting and budgets for TikTok Ads: TikTok Ads Manager campaigns, Smart Creative ads, video uploads, TikTok ads audits and ROAS reporting, from Cursor.",
+  "author": {
+    "name": "PaidSync",
+    "email": "support@paidsync.ai"
+  },
+  "homepage": "https://paidsync.ai",
+  "repository": "https://github.com/PaidSync/paidsync-tiktok-ads-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "tiktok ads",
+    "tiktok ads mcp",
+    "tiktok ads manager",
+    "tiktok for business",
+    "tiktok advertising",
+    "tiktok marketing",
+    "video ads",
+    "short video ads",
+    "spark ads",
+    "smart creative",
+    "ad groups",
+    "targeting",
+    "tiktok ads audit",
+    "creative fatigue",
+    "video creative",
+    "budgets",
+    "bidding",
+    "roas",
+    "cpa",
+    "conversions",
+    "paid social",
+    "campaign management",
+    "ad copy",
+    "mcp"
+  ],
+  "category": "marketing",
+  "tags": [
+    "advertising",
+    "marketing",
+    "paid-social",
+    "tiktok-ads",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "rules": "./rules/",
+  "commands": "./commands/",
+  "mcpServers": "./mcp.json"
+}
